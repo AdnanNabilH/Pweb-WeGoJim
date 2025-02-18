@@ -1,0 +1,187 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #141414; /* Matching background */
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links input {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+.login-btn {
+    background-color: #ff0004;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.hero-content {
+    max-width: 40%;
+    padding-left: 50px;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+.red-text {
+    color: #ff0004;
+}
+
+p {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.cta-btn {
+    background-color: #ff0004;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.hero-image {
+    position: relative;
+    width: 600px;
+    height: 500px;
+    display: flex;
+    justify-content: center; /* Menempatkan gambar di tengah */
+    align-items: center;
+}
+
+.red-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Untuk menempatkan lingkaran di tengah */
+    width: 400px; /* Ukuran lingkaran */
+    height: 400px;
+    background-color: red;
+    border-radius: 50%;
+    z-index: 0; /* Pastikan lingkaran berada di belakang */
+}
+
+.hero-image img {
+    position: relative;
+    z-index: 1; /* Pastikan gambar berada di depan lingkaran */
+    max-height: 450px; /* Ukuran gambar */
+}
+
+.stats {
+    position: absolute;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.stat-item {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 16px;
+    min-width: 100px; /* Lebar minimal untuk setiap kotak */
+    z-index: 2; /* Pastikan kotak berada di depan lingkaran */
+}
+
+
+.navbar {
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-between; /* Memastikan elemen-elemen navbar direnggangkan */
+    align-items: center; /* Menyelaraskan logo dan teks di tengah secara vertikal */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    margin-right: 10px; /* Jarak antara logo dan tulisan */
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: white;
+}
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Jarak antara item navbar */
+}
+
+.navbar-menu a, .navbar-menu button {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+.navbar-menu .btn-daftar {
+    background-color: #ff0000;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
